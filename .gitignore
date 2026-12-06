@@ -6,3 +6,6 @@
 
 .vscode/
 sictools.jar
+
+out/
+*.class
